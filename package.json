@@ -1,0 +1,12 @@
+{
+  "name": "biminds-web",
+  "version": "1.0.0",
+  "description": "Sitio web oficial de BIMINDS – El de los celulares",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
